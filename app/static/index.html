@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CareerMatch AI</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="workspace">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Portfolio Project</p>
+            <h1>CareerMatch AI</h1>
+          </div>
+          <a class="docs-link" href="/docs">API Docs</a>
+        </header>
+
+        <section class="input-panel">
+          <div class="panel-heading">
+            <div>
+              <h2>Resume Analyzer</h2>
+              <p>Paste a resume, rank roles, and generate a focused skill-gap plan.</p>
+            </div>
+            <button id="loadSample" type="button">Load Sample</button>
+          </div>
+          <textarea id="resumeText" spellcheck="false"></textarea>
+          <div class="actions">
+            <label>
+              Top matches
+              <input id="topK" type="number" min="1" max="10" value="5" />
+            </label>
+            <button id="analyze" type="button">Analyze Match</button>
+          </div>
+        </section>
+      </section>
+
+      <aside class="summary">
+        <section class="profile-card">
+          <p class="eyebrow">Detected Profile</p>
+          <h2 id="profileName">Waiting for resume</h2>
+          <p id="profileHeadline">Paste a resume to extract skills and experience.</p>
+          <div class="metric-row">
+            <div>
+              <span id="skillCount">0</span>
+              <label>skills</label>
+            </div>
+            <div>
+              <span id="years">0</span>
+              <label>years</label>
+            </div>
+          </div>
+        </section>
+        <section class="skills-card">
+          <p class="eyebrow">Extracted Skills</p>
+          <div id="skills" class="chips"></div>
+        </section>
+      </aside>
+
+      <section class="results">
+        <div class="section-heading">
+          <h2>Ranked Matches</h2>
+          <p id="resultStatus">Run an analysis to see scored recommendations.</p>
+        </div>
+        <div id="matches" class="match-grid"></div>
+      </section>
+
+      <section class="learning">
+        <div class="section-heading">
+          <h2>Learning Plan</h2>
+          <p>Prioritized from the top matching roles.</p>
+        </div>
+        <div id="learningPlan" class="plan-list"></div>
+      </section>
+    </main>
+
+    <template id="matchTemplate">
+      <article class="match-card">
+        <div class="match-top">
+          <div>
+            <p class="company"></p>
+            <h3></h3>
+            <span class="meta"></span>
+          </div>
+          <div class="score"></div>
+        </div>
+        <p class="description"></p>
+        <div class="row">
+          <div>
+            <p class="label">Matched</p>
+            <div class="matched chips"></div>
+          </div>
+          <div>
+            <p class="label">Missing</p>
+            <div class="missing chips"></div>
+          </div>
+        </div>
+        <ul class="highlights"></ul>
+      </article>
+    </template>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>

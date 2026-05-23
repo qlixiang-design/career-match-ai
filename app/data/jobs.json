@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ml-platform-engineer",
+    "title": "Machine Learning Platform Engineer",
+    "company": "Northstar AI",
+    "location": "Remote",
+    "level": "Mid-Senior",
+    "salary_range": "$135k-$175k",
+    "skills": ["Python", "FastAPI", "Docker", "Kubernetes", "MLOps", "Model Monitoring", "PostgreSQL", "CI/CD"],
+    "responsibilities": [
+      "Build production APIs for model inference and evaluation",
+      "Design model monitoring dashboards for drift and latency",
+      "Own CI/CD workflows for machine learning services"
+    ],
+    "description": "We are looking for an engineer who can turn machine learning prototypes into observable, reliable production services using Python, FastAPI, Docker, Kubernetes, and MLOps practices."
+  },
+  {
+    "id": "data-product-analyst",
+    "title": "Data Product Analyst",
+    "company": "BrightMetrics",
+    "location": "New York, NY",
+    "level": "Mid-Level",
+    "salary_range": "$105k-$135k",
+    "skills": ["SQL", "Python", "A/B Testing", "Tableau", "Product Analytics", "Experimentation", "Statistics"],
+    "responsibilities": [
+      "Translate product questions into measurable analytics plans",
+      "Analyze experiments and retention funnels",
+      "Partner with engineering and design on product decisions"
+    ],
+    "description": "This role blends product intuition with rigorous analytics. Strong SQL, experimentation, statistics, and stakeholder communication are essential."
+  },
+  {
+    "id": "backend-python-engineer",
+    "title": "Backend Python Engineer",
+    "company": "LedgerWorks",
+    "location": "San Francisco, CA",
+    "level": "Mid-Level",
+    "salary_range": "$125k-$160k",
+    "skills": ["Python", "FastAPI", "PostgreSQL", "Redis", "Docker", "API Design", "Testing", "Cloud"],
+    "responsibilities": [
+      "Develop secure APIs for financial workflows",
+      "Improve service latency and reliability",
+      "Write automated tests and ship through CI/CD"
+    ],
+    "description": "LedgerWorks needs a backend engineer with strong Python, API design, database modeling, testing, and cloud deployment skills."
+  },
+  {
+    "id": "ai-application-engineer",
+    "title": "AI Application Engineer",
+    "company": "FlowForge",
+    "location": "Seattle, WA",
+    "level": "Mid-Senior",
+    "salary_range": "$145k-$190k",
+    "skills": ["Python", "LLM", "RAG", "Vector Search", "FastAPI", "Prompt Engineering", "Evaluation", "TypeScript"],
+    "responsibilities": [
+      "Build AI-assisted workflows using retrieval and evaluation",
+      "Create robust APIs around LLM-powered features",
+      "Measure answer quality and user impact"
+    ],
+    "description": "The ideal candidate can combine software engineering with LLM application patterns including RAG, vector search, prompt engineering, and offline evaluation."
+  },
+  {
+    "id": "full-stack-data-apps",
+    "title": "Full Stack Data Applications Engineer",
+    "company": "CivicData Lab",
+    "location": "Washington, DC",
+    "level": "Entry-Mid",
+    "salary_range": "$95k-$130k",
+    "skills": ["Python", "JavaScript", "FastAPI", "Data Visualization", "Pandas", "Docker", "Accessibility", "UX"],
+    "responsibilities": [
+      "Build interactive tools around public datasets",
+      "Design clear dashboards for non-technical users",
+      "Package applications for reproducible deployment"
+    ],
+    "description": "This role is for an engineer who likes building useful, polished data applications with Python APIs, browser-based dashboards, and accessible UX."
+  },
+  {
+    "id": "devops-automation-engineer",
+    "title": "DevOps Automation Engineer",
+    "company": "LaunchGrid",
+    "location": "Austin, TX",
+    "level": "Mid-Level",
+    "salary_range": "$115k-$150k",
+    "skills": ["Python", "GitHub Actions", "Docker", "Terraform", "AWS", "Monitoring", "Linux", "Security"],
+    "responsibilities": [
+      "Automate cloud infrastructure and deployment workflows",
+      "Maintain GitHub Actions pipelines",
+      "Improve monitoring, alerting, and security posture"
+    ],
+    "description": "LaunchGrid is hiring a DevOps engineer focused on automation, CI/CD, Docker, Terraform, AWS, and operational reliability."
+  }
+]

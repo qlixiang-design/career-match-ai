@@ -1,0 +1,11 @@
+Alex Chen
+Backend and AI Application Engineer
+4 years experience building Python services, FastAPI APIs, data applications, and Dockerized deployments.
+
+Skills: Python, FastAPI, SQL, PostgreSQL, Docker, GitHub Actions, Testing, JavaScript, Pandas, Product Analytics.
+
+Experience
+- Built internal analytics APIs used by product teams to inspect funnel and retention metrics.
+- Created automated tests and CI pipelines for Python backend services.
+- Designed dashboards that helped non-technical stakeholders compare model output quality.
+- Deployed containerized services and monitored latency, errors, and adoption metrics.
